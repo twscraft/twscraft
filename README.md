@@ -14,7 +14,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 <br>
 
-<a href="https://astral-peak.vercel.app"><img alt="Open my game dev portfolio, Astral Peak" src="https://img.shields.io/badge/Portfolio-Astral%20Peak-0F6E94?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://twscraft.vercel.app"><img alt="Open my game dev portfolio, Astral Peak" src="https://img.shields.io/badge/Portfolio-Astral%20Peak-0F6E94?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://twscraft.itch.io/"><img alt="Play my games on itch.io" src="https://img.shields.io/badge/itch.io-Play%20my%20games-C2410C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
 <a href="https://github.com/user-attachments/files/32179283/CV_Alejandro_Mendoza_GameDev.ENG.pdf"><img alt="Download my CV in English (PDF)" src="https://img.shields.io/badge/Download-CV%20English-0F6E94?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 <a href="https://github.com/user-attachments/files/32179281/CV_Alejandro_Mendoza_GameDev.ESP.pdf"><img alt="Descargar mi CV en español (PDF)" src="https://img.shields.io/badge/Descargar-CV%20Espa%C3%B1ol-C2410C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
@@ -52,7 +52,7 @@ Soy estudiante de Ciencias computacionales en la **Universidad Autónoma del Est
 ### Capiball
 
 A game built with **Unity and C#** under the **Astral Peak** name.
-[See it in my portfolio →](https://astral-peak.vercel.app)
+[See it in my portfolio →](https://twscraft.vercel.app)
 
 <!--
   Después agregare esto xd:
