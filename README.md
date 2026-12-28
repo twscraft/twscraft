@@ -13,7 +13,6 @@
 </a>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 <br>
-
 <!--
   Inicio Icono Vercel
 -->
@@ -21,7 +20,6 @@
 <!--
   Fin Icono vercel
 -->
-
 <!--
   Inicio Itchio
 -->
@@ -29,7 +27,6 @@
 <!--
   Fin Itchio
 -->
-
 <!--
   Inicio CV ENG
 -->
@@ -37,17 +34,13 @@
 <!--
   Fin CV ENG
 -->
-
 <!--
   Inicio CV ESP
 -->
 <a href="https://github.com/user-attachments/files/36908121/CV_Alejandro_Mendoza_GameDev.ESP.pdf"><img alt="Descargar mi CV en español (PDF)" src="https://img.shields.io/badge/Descargar-CV%20Espa%C3%B1ol-C2410C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 <!--
   Fin CV ESP
--->f)
-
-
-
+-->
 </div>
 
 <br>
